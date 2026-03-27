@@ -1,0 +1,22 @@
+# Variables de entorno
+.env
+
+# Entornos virtuales
+venv/
+.venv/
+env/
+.env_back/
+
+# Archivos compilados en Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Archivos propios de MacOS
+.DS_Store
+
+# Carpetas de editores de código (IDEs)
+.vscode/
+.idea/
+*.swp
+*.swo
